@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Un Petit Coup de Main — Petits services de quartier</title>
+    <title>Un Petit Coup de Main — Small neighbourhood services</title>
     <meta
       name="description"
-      content="Petits travaux de jardin, d'hiver et de maison près de chez vous. Prix simples, demande en ligne, confirmation par un adulte responsable."
+      content="Small garden, winter and home jobs near you. Simple prices, an online request, confirmed by a responsible adult."
     />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/tokens.css" />
@@ -19,134 +19,423 @@
   <body>
     <!-- ===== Header ===== -->
     <header class="site-header">
-      <div class="content-max">
+      <div class="content-max header-inner">
         <a class="brand" href="#top">
-          <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" />
+          <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" width="36" height="36" />
           <span class="brand-word">Un Petit Coup de Main</span>
         </a>
-        <nav class="main-nav" aria-label="Navigation principale">
+        <nav class="main-nav" aria-label="Main navigation">
           <a href="#services">Services</a>
-          <a href="#comment-ca-marche">Comment ça marche</a>
-          <a href="#reserver">Réserver</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn btn-primary btn-small" href="#reserver">Réserver</a>
+        <a class="btn btn-primary btn-pill btn-small" href="#book">Book now</a>
       </div>
     </header>
 
     <main id="top">
       <!-- ===== Hero ===== -->
-      <section class="hero navy-panel on-navy">
-        <div class="content-max hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">Petits services de quartier</span>
-            <h1>
-              Un petit coup de main
-              <span class="accent-yellow swoosh-under">près de chez vous&nbsp;!</span>
-            </h1>
-            <p class="subhead">
-              J'aide pour les petites tâches du jardin, de l'hiver et de la
-              maison. Choisissez un service, envoyez votre demande, et un
-              adulte responsable vous recontacte pour tout confirmer.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#services">Voir les services</a>
-              <a class="btn btn-secondary" href="#reserver">Faire une demande</a>
-            </div>
-            <p class="hero-tagline">
-              Petits services, petits prix, grandes ambitions.
-            </p>
+      <section class="hero section-light">
+        <div class="content-max hero-copy">
+          <span class="eyebrow">Small neighbourhood services</span>
+          <h1>
+            <span class="hero-line-1">A little hand</span>
+            <span class="hero-line-2">
+              <span class="title-italic swoosh-under">
+                right next door!
+                <svg class="swoosh-svg swoosh-hero" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path d="M3 10.5C72 3.5 168 3.5 237 8.5" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+                </svg>
+              </span>
+            </span>
+          </h1>
+          <p class="hero-subhead">
+            I help with small garden, winter and home tasks. Choose a service,
+            send your request, and a responsible adult will get back to you to
+            confirm everything.
+          </p>
+          <div class="hero-cta-wrap">
+            <a class="btn btn-primary" href="#book">Book now<span id="hero-lowest-price"></span></a>
           </div>
-          <div class="hero-logo">
-            <img
-              src="assets/logo-placeholder.svg"
-              alt="Un Petit Coup de Main"
-              width="320"
-              height="320"
-            />
+          <ul class="hero-trust" aria-label="Service guarantees">
+            <li>
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Fixed prices, shown upfront</span>
+            </li>
+            <li>
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Confirmed by a responsible adult</span>
+            </li>
+            <li>
+              <span class="trust-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Pay only after the job is done</span>
+            </li>
+          </ul>
+          <p class="hero-tagline">Little hand, big help.</p>
+        </div>
+
+        <div class="panel-max">
+          <div class="navy-panel on-navy hero-media-panel">
+            <div class="hero-logo-stage">
+              <img
+                src="assets/logo-placeholder.svg"
+                alt="Un Petit Coup de Main — Little hand, big help"
+                width="260"
+                height="260"
+              />
+            </div>
+            <div class="icon-row" id="hero-icon-row"></div>
           </div>
         </div>
+      </section>
+
+      <!-- ===== How it works ===== -->
+      <section id="how-it-works" class="section section-ice">
         <div class="content-max">
-          <div class="icon-row" id="hero-icon-row"></div>
+          <div class="section-head section-head-center">
+            <h2>
+              Book in
+              <span class="title-italic swoosh-under">
+                4 simple steps
+                <svg class="swoosh-svg" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path d="M3 10.5C72 3.5 168 3.5 237 8.5" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+                </svg>
+              </span>
+            </h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-card-top">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6" /><line x1="8" y1="12" x2="21" y2="12" /><line x1="8" y1="18" x2="21" y2="18" /><line x1="3" y1="6" x2="3.01" y2="6" /><line x1="3" y1="12" x2="3.01" y2="12" /><line x1="3" y1="18" x2="3.01" y2="18" /></svg>
+                </div>
+                <span class="step-number">1</span>
+              </div>
+              <h3>Choose a service</h3>
+              <p>Browse the list and pick what you need.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-card-top">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+                </div>
+                <span class="step-number">2</span>
+              </div>
+              <h3>Send your request</h3>
+              <p>Fill in the short form, in under a minute.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-card-top">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z" /></svg>
+                </div>
+                <span class="step-number">3</span>
+              </div>
+              <h3>A responsible adult calls you back</h3>
+              <p>
+                A responsible parent calls to confirm the task, the day and the
+                time.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-card-top">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                </div>
+                <span class="step-number">4</span>
+              </div>
+              <h3>All done!</h3>
+              <p>
+                The job is done under supervision, and you pay once the service
+                is complete.
+              </p>
+              <div class="step-card-cta">
+                <a class="btn btn-primary btn-small" href="#book">Book now</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="safety-note">
+            <div class="safety-note-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" /><line x1="12" y1="9" x2="12" y2="13" /><line x1="12" y1="17" x2="12.01" y2="17" /></svg>
+            </div>
+            <div>
+              <h3>Safety first</h3>
+              <p>
+                Every request is checked and accepted by an adult. Tasks stay
+                simple and suitable: no dangerous machines, no heavy objects, no
+                work at height. Mowing is done with the customer's mower and
+                under adult supervision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Seasons bento ===== -->
+      <section id="seasons" class="section section-light">
+        <div class="content-max">
+          <div class="section-head section-head-center">
+            <h2>
+              A helping hand for
+              <span class="title-italic">every season</span>
+            </h2>
+          </div>
+
+          <div class="bento-rows">
+            <!-- Row 1: Fall (Visual LEFT, Text RIGHT) -->
+            <div class="bento-row">
+              <div class="season-visual season-visual-navy on-navy" data-photo="assets/seasons/fall.jpg">
+                <div class="season-illustration" aria-hidden="true">
+                  <svg class="season-spark season-spark-yellow" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="6" y1="14" x2="12" y2="6" />
+                    <line x1="16" y1="16" x2="26" y2="10" />
+                    <line x1="18" y1="24" x2="30" y2="24" />
+                  </svg>
+                  <svg class="season-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                  </svg>
+                </div>
+              </div>
+              <div class="season-text">
+                <h3>Fall</h3>
+                <p>Leaves piling up? I'll rake them so your yard stays clean.</p>
+                <a class="season-link" href="#cat-jardin">
+                  <span>See services</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 2: Winter (Text LEFT, Visual RIGHT on desktop; Visual above Text on mobile) -->
+            <div class="bento-row bento-row-reverse">
+              <div class="season-visual season-visual-ice" data-photo="assets/seasons/winter.jpg">
+                <div class="season-illustration" aria-hidden="true">
+                  <svg class="season-spark season-spark-gold" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="6" y1="14" x2="12" y2="6" />
+                    <line x1="16" y1="16" x2="26" y2="10" />
+                    <line x1="18" y1="24" x2="30" y2="24" />
+                  </svg>
+                  <svg class="season-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="2" y1="12" x2="22" y2="12" />
+                    <line x1="12" y1="2" x2="12" y2="22" />
+                    <path d="m20 16-4-4 4-4" />
+                    <path d="m4 8 4 4-4 4" />
+                    <path d="m16 4-4 4-4-4" />
+                    <path d="m8 20 4-4 4 4" />
+                  </svg>
+                </div>
+              </div>
+              <div class="season-text">
+                <h3>Winter</h3>
+                <p>Small driveway, steps or path: I'll clear the light snow.</p>
+                <a class="season-link" href="#cat-hiver">
+                  <span>See services</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 3: Spring & summer (Visual LEFT, Text RIGHT) -->
+            <div class="bento-row">
+              <div class="season-visual season-visual-ice" data-photo="assets/seasons/spring-summer.jpg">
+                <div class="season-illustration" aria-hidden="true">
+                  <svg class="season-spark season-spark-gold" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="6" y1="14" x2="12" y2="6" />
+                    <line x1="16" y1="16" x2="26" y2="10" />
+                    <line x1="18" y1="24" x2="30" y2="24" />
+                  </svg>
+                  <svg class="season-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2" />
+                    <path d="M12 20v2" />
+                    <path d="m4.93 4.93 1.41 1.41" />
+                    <path d="m17.66 17.66 1.41 1.41" />
+                    <path d="M2 12h2" />
+                    <path d="M20 12h2" />
+                    <path d="m6.34 17.66-1.41 1.41" />
+                    <path d="m19.07 4.93-1.41 1.41" />
+                  </svg>
+                </div>
+              </div>
+              <div class="season-text">
+                <h3>Spring &amp; summer</h3>
+                <p>
+                  Watering, weeding, and mowing with your mower. Your yard is in
+                  good hands.
+                </p>
+                <a class="season-link" href="#cat-jardin">
+                  <span>See services</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 4: Home (Text LEFT, Visual RIGHT on desktop; Visual above Text on mobile) -->
+            <div class="bento-row bento-row-reverse">
+              <div class="season-visual season-visual-navy on-navy" data-photo="assets/seasons/home.jpg">
+                <div class="season-illustration" aria-hidden="true">
+                  <svg class="season-spark season-spark-yellow" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <line x1="6" y1="14" x2="12" y2="6" />
+                    <line x1="16" y1="16" x2="26" y2="10" />
+                    <line x1="18" y1="24" x2="30" y2="24" />
+                  </svg>
+                  <svg class="season-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                  </svg>
+                </div>
+              </div>
+              <div class="season-text">
+                <h3>Home</h3>
+                <p>Garage, entryway, patio furniture: help with the small jobs.</p>
+                <a class="season-link" href="#cat-maison">
+                  <span>See services</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- ===== Services ===== -->
-      <section id="services" class="section section-light">
+      <section id="services" class="section section-ice">
         <div class="content-max">
           <div class="section-head">
-            <h2 class="swoosh-under">Ce que je peux faire</h2>
+            <h2>What I can help with</h2>
             <p>
-              Des prix simples, fixés à l'avance. Le détail de chaque tâche
-              est confirmé avec vous avant le jour J.
+              Simple prices, fixed in advance. The details of each task are
+              confirmed with you before the day.
             </p>
           </div>
           <div id="services-list"></div>
           <p class="services-note">
-            Les prix sont indiqués par tâche, pour une petite surface. Pour un
-            travail plus grand, le prix est discuté avant de commencer.
+            Prices are shown per task, for a small area. For a bigger job, the
+            price is discussed before starting.
           </p>
         </div>
       </section>
 
-      <!-- ===== Comment ça marche ===== -->
-      <section id="comment-ca-marche" class="section navy-panel on-navy how-it-works">
-        <div class="content-max">
-          <div class="section-head">
-            <h2 class="swoosh-under" style="color: var(--color-white)">
-              Comment ça marche&nbsp;?
+      <!-- ===== Why choose us ===== -->
+      <section id="why-choose-us" class="section section-light">
+        <div class="content-max why-grid">
+          <div class="why-copy">
+            <h2>Small prices, <span class="title-italic">big</span> help</h2>
+            <p>
+              A simple, honest service made for neighbours. You know exactly
+              what you'll pay before you book.
+            </p>
+          </div>
+          <ul class="why-list">
+            <li>
+              <span class="why-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Clear price for every job</span>
+            </li>
+            <li>
+              <span class="why-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Every request checked by an adult</span>
+            </li>
+            <li>
+              <span class="why-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>No online payment</span>
+            </li>
+            <li>
+              <span class="why-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              <span>Simple, safe tasks</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== Safety panel ===== -->
+      <section id="safety" class="section-panel-wrap section-light">
+        <div class="panel-max">
+          <div class="navy-panel on-navy safety-panel">
+            <div class="safety-panel-copy">
+              <h2>Safety first</h2>
+              <p>
+                Every request is checked and accepted by a responsible adult.
+                Jobs stay simple: no dangerous machines, no heavy lifting, no
+                work at height, and light snow only. Mowing is done with your
+                mower, with an adult supervising.
+              </p>
+              <a class="btn btn-secondary" href="#book">Send a request</a>
+            </div>
+            <div class="safety-panel-logo">
+              <img
+                src="assets/logo-placeholder.svg"
+                alt="Un Petit Coup de Main — Little hand, big help"
+                width="240"
+                height="240"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Regular help ===== -->
+      <section id="regular-help" class="section section-light">
+        <div class="content-max regular-grid">
+          <div class="regular-copy">
+            <h2>
+              Need help on a
+              <span class="title-italic">regular basis</span>?
             </h2>
+            <p>
+              Watering while you're on vacation, raking every week in the fall,
+              clearing snow after each light snowfall. Just mention it in the
+              "Details" field of the form.
+            </p>
+            <ul class="regular-points">
+              <li>
+                <span class="trust-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>An adult will check with you what's possible.</span>
+              </li>
+              <li>
+                <span class="trust-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+                <span>You pay the same price per job.</span>
+              </li>
+            </ul>
           </div>
-          <div class="steps">
-            <div class="step">
-              <div class="step-number">1</div>
-              <h3>Choisissez un service</h3>
-              <p>Parcourez la liste et sélectionnez ce dont vous avez besoin.</p>
-            </div>
-            <div class="step">
-              <div class="step-number">2</div>
-              <h3>Envoyez votre demande</h3>
-              <p>Remplissez le petit formulaire, en moins d'une minute.</p>
-            </div>
-            <div class="step">
-              <div class="step-number">3</div>
-              <h3>Un adulte vous recontacte</h3>
-              <p>
-                Un parent responsable vous appelle pour confirmer la tâche, le
-                jour et l'heure.
-              </p>
-            </div>
-            <div class="step">
-              <div class="step-number">4</div>
-              <h3>C'est fait&nbsp;!</h3>
-              <p>
-                Le travail est réalisé avec supervision, et vous payez une
-                fois le service terminé.
-              </p>
-            </div>
-          </div>
-          <div class="safety-note" id="safety-note-icon">
-            <div>
-              <h3>La sécurité d'abord</h3>
-              <p>
-                Chaque demande est vérifiée et acceptée par un adulte. Les
-                tâches restent simples et adaptées&nbsp;: pas de machines
-                dangereuses, pas d'objets lourds, pas de travail en hauteur.
-                La tonte se fait avec la tondeuse du client et sous la
-                supervision d'un adulte.
-              </p>
-            </div>
+          <div class="regular-card on-navy">
+            <p class="regular-card-line">Tell us what you need.</p>
+            <a class="btn btn-primary" href="#book">Send a request</a>
           </div>
         </div>
       </section>
 
       <!-- ===== Booking form ===== -->
-      <section id="reserver" class="section section-ice">
+      <section id="book" class="section section-ice">
         <div class="content-max">
-          <div class="section-head">
-            <h2 class="swoosh-under">Faire une demande</h2>
+          <div class="section-head section-head-center">
+            <h2>Send a request</h2>
             <p>
-              Remplissez ce formulaire. Un adulte responsable vous
-              recontactera pour confirmer.
+              Fill in this form. A responsible adult will get back to you to
+              confirm.
             </p>
           </div>
 
@@ -164,18 +453,18 @@
 
               <p class="honeypot-field">
                 <label>
-                  Ne pas remplir si vous êtes humain :
+                  Do not fill this out if you are human:
                   <input name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
                 </label>
               </p>
 
               <div class="field">
-                <label for="field-name">Votre nom</label>
+                <label for="field-name">Your name</label>
                 <input
                   type="text"
                   id="field-name"
                   name="name"
-                  placeholder="Prénom et nom"
+                  placeholder="First and last name"
                   minlength="2"
                   maxlength="80"
                   required
@@ -185,12 +474,12 @@
               </div>
 
               <div class="field">
-                <label for="field-phone">Numéro de téléphone</label>
+                <label for="field-phone">Phone number</label>
                 <input
                   type="tel"
                   id="field-phone"
                   name="phone"
-                  placeholder="Pour vous rappeler"
+                  placeholder="So we can call you back"
                   required
                   aria-describedby="error-phone"
                 />
@@ -198,12 +487,12 @@
               </div>
 
               <div class="field">
-                <label for="field-address">Adresse du service</label>
+                <label for="field-address">Service address</label>
                 <input
                   type="text"
                   id="field-address"
                   name="address"
-                  placeholder="Rue, ville"
+                  placeholder="Street, city"
                   minlength="5"
                   maxlength="160"
                   required
@@ -213,46 +502,46 @@
               </div>
 
               <div class="field">
-                <label for="field-service">Service souhaité</label>
+                <label for="field-service">Service wanted</label>
                 <select id="field-service" name="service" required aria-describedby="error-service">
-                  <option value="">Choisir un service</option>
+                  <option value="">Choose a service</option>
                   <!-- OPTIONS:START — generated by scripts/build-options.js from js/catalog.js. Do not edit by hand. -->
-                  <option value="tondre-pelouse">Tondre la pelouse — 3 $</option>
-                  <option value="ramasser-feuilles">Ramasser les feuilles — 4 $</option>
-                  <option value="arroser-plantes">Arroser les plantes — 2 $</option>
-                  <option value="desherber">Désherber une petite zone — 3 $</option>
-                  <option value="balayer-terrasse">Balayer une terrasse — 3 $</option>
-                  <option value="deneiger-entree">Déneiger une petite entrée — 5 $</option>
-                  <option value="deneiger-escaliers">Déneiger les escaliers extérieurs — 3 $</option>
-                  <option value="deblayer-chemin">Déblayer un petit chemin — 5 $</option>
-                  <option value="ranger-garage">Ranger de petits objets dans un garage — 10 $</option>
-                  <option value="balayer-entree">Balayer une entrée — 5 $</option>
-                  <option value="nettoyer-meubles">Nettoyer les meubles de jardin — 3 $</option>
-                  <option value="ramasser-branches">Aider à ramasser des branches — 2 $</option>
-                  <option value="meubles-legers">Aider à installer et placer des meubles légers — 4 $</option>
+                  <option value="tondre-pelouse">Mow the lawn — $3</option>
+                  <option value="ramasser-feuilles">Rake the leaves — $4</option>
+                  <option value="arroser-plantes">Water the plants — $2</option>
+                  <option value="desherber">Weed a small area — $3</option>
+                  <option value="balayer-terrasse">Sweep a patio — $3</option>
+                  <option value="deneiger-entree">Shovel a small driveway — $5</option>
+                  <option value="deneiger-escaliers">Shovel the outdoor steps — $3</option>
+                  <option value="deblayer-chemin">Clear a small path — $5</option>
+                  <option value="ranger-garage">Tidy small items in a garage — $10</option>
+                  <option value="balayer-entree">Sweep an entryway — $5</option>
+                  <option value="nettoyer-meubles">Clean patio furniture — $3</option>
+                  <option value="ramasser-branches">Help pick up branches — $2</option>
+                  <option value="meubles-legers">Help set up light furniture — $4</option>
                   <!-- OPTIONS:END -->
                 </select>
                 <p class="field-error" id="error-service" role="alert" hidden></p>
                 <p class="live-price" id="live-price" hidden>
-                  Prix du service :
-                  <span class="price-badge" id="live-price-value">0 $</span>
+                  Service price:
+                  <span class="price-badge" id="live-price-value">$0</span>
                 </p>
                 <input type="hidden" name="service_name" id="field-service-name" />
                 <input type="hidden" name="service_price" id="field-service-price" />
               </div>
 
               <div class="field">
-                <label for="field-date">Date souhaitée</label>
+                <label for="field-date">Preferred date</label>
                 <input type="date" id="field-date" name="date" aria-describedby="error-date" />
                 <p class="field-error" id="error-date" role="alert" hidden></p>
               </div>
 
               <div class="field">
-                <label for="field-message">Précisions</label>
+                <label for="field-message">Details</label>
                 <textarea
                   id="field-message"
                   name="message"
-                  placeholder="Taille de la zone, accès, horaires…"
+                  placeholder="Area size, access, timing…"
                   maxlength="500"
                 ></textarea>
               </div>
@@ -260,63 +549,238 @@
               <div class="field consent-field">
                 <input type="checkbox" id="field-consent" name="consent" required aria-describedby="error-consent" />
                 <label for="field-consent">
-                  J'accepte que mes informations soient utilisées uniquement
-                  pour répondre à ma demande.
-                  (<a href="#confidentialite">Voir la confidentialité</a>)
+                  I agree that my information will be used only to answer my
+                  request. (<a href="#privacy">See our privacy notice</a>)
                 </label>
               </div>
               <p class="field-error" id="error-consent" role="alert" hidden></p>
 
-              <button type="submit" class="btn btn-primary" id="submit-button" style="width: 100%">
-                Envoyer ma demande
+              <button type="submit" class="btn btn-primary btn-submit" id="submit-button">
+                Send my request
               </button>
               <p class="form-note">
-                Aucun paiement en ligne. Vous payez seulement une fois le
-                service terminé.
+                No online payment. You pay only once the service is complete.
               </p>
             </form>
           </div>
         </div>
       </section>
 
+      <!-- ===== FAQ ===== -->
+      <section id="faq" class="section section-light">
+        <div class="panel-max">
+          <div class="faq-panel">
+            <div class="section-head section-head-center">
+              <h2>Common <span class="title-italic">questions</span></h2>
+            </div>
+
+            <div class="faq-groups">
+              <div class="faq-group">
+                <h3>Services</h3>
+                <div class="faq-list">
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>What services do you offer?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        Small yard, winter and home jobs. The full list and
+                        prices are in the Services section.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>Do I need to provide the equipment?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        For mowing, yes: it's done with your mower. For other
+                        jobs, equipment is confirmed with you on the call.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>What if the job is bigger than expected?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        Listed prices are for a small area. For bigger jobs, the
+                        price is agreed with you before any work starts.
+                      </p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+
+              <div class="faq-group">
+                <h3>Booking &amp; payment</h3>
+                <div class="faq-list">
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>How do I book?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        Fill in the request form. A responsible adult will call
+                        you to confirm the job, the day and the time.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>When do I pay?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        Only after the job is done, directly with the
+                        responsible adult. There's no online payment.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>Can I cancel?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        Yes. Nothing is paid upfront, so cancelling costs
+                        nothing. Just let the responsible adult know.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>What if the weather is bad?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        If it isn't safe to work, the responsible adult will
+                        suggest another time.
+                      </p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+
+              <div class="faq-group">
+                <h3>Safety &amp; privacy</h3>
+                <div class="faq-list">
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>Who supervises the work?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        A responsible adult checks every request, supervises the
+                        work, and handles bookings and payment.
+                      </p>
+                    </div>
+                  </details>
+                  <details class="faq-item">
+                    <summary class="faq-question">
+                      <span>What happens to my information?</span>
+                      <span class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                      </span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>
+                        It's used only to answer your request. It's never shown
+                        on the site, and it's deleted once your request is
+                        handled.
+                      </p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- ===== Privacy ===== -->
-      <section id="confidentialite" class="section section-light privacy-block">
+      <section id="privacy" class="section section-light privacy-block">
         <div class="content-max">
           <div class="section-head">
-            <h2>Confidentialité</h2>
+            <h2>Privacy</h2>
           </div>
           <p>
-            Les informations envoyées par ce formulaire (nom, téléphone,
-            adresse, service, date, message) servent uniquement à répondre à
-            votre demande. Elles sont transmises à un adulte responsable, ne
-            sont jamais affichées sur ce site, ne sont ni vendues ni
-            partagées, et sont supprimées une fois la demande traitée. Pour
-            faire supprimer vos informations, mentionnez-le lors de l'appel
-            de confirmation.
+            The information sent through this form (name, phone, address,
+            service, date, message) is used only to answer your request. It is
+            passed to a responsible adult, never shown on this site, never sold
+            or shared, and deleted once your request has been handled. To have
+            your information deleted, just mention it during the confirmation
+            call.
           </p>
         </div>
       </section>
     </main>
 
     <!-- ===== Footer ===== -->
-    <footer class="site-footer">
-      <div class="footer-swoosh"></div>
-      <div class="content-max">
-        <div class="footer-brand">
-          <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" />
-        </div>
-        <div class="footer-lines">
-          <p class="line-1">Un Petit Coup de Main — by César</p>
-          <p>Petits services, petits prix, grandes ambitions.</p>
-          <p>
-            Les demandes, rendez-vous et paiements sont gérés par un adulte
-            responsable.
+    <footer class="site-footer on-navy">
+      <div class="footer-swoosh" aria-hidden="true"></div>
+      <div class="content-max footer-grid">
+        <div class="footer-col footer-brand-col">
+          <div class="footer-brand">
+            <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" width="36" height="36" />
+            <span class="footer-name">Un Petit Coup de Main — by César</span>
+          </div>
+          <p class="footer-tagline">Little hand, big help.</p>
+          <p class="footer-adult-note">
+            Requests, appointments and payments are handled by a responsible
+            adult.
           </p>
         </div>
-        <p class="footer-meta">
-          <a href="#confidentialite">Confidentialité</a> ·
-          <span id="footer-year-line">© Un Petit Coup de Main</span>
-        </p>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#cat-jardin">Garden</a></li>
+            <li><a href="#cat-hiver">Winter</a></li>
+            <li><a href="#cat-maison">Home</a></li>
+            <li><a href="#book">Book now</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#why-choose-us">Why choose us</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="content-max footer-bottom">
+        <p id="footer-year-line">© Un Petit Coup de Main</p>
       </div>
     </footer>
 

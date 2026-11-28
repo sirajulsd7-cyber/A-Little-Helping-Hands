@@ -1,8 +1,14 @@
-import { CATEGORIES, SERVICES, activeServicesByCategory } from "./catalog.js";
+import {
+  CATEGORIES,
+  SERVICES,
+  activeServicesByCategory,
+  lowestActivePrice,
+} from "./catalog.js";
 import { iconMarkup } from "./icons.js";
 
 const servicesList = document.getElementById("services-list");
 const heroIconRow = document.getElementById("hero-icon-row");
+const heroCtaPrice = document.getElementById("hero-lowest-price");
 const footerYearLine = document.getElementById("footer-year-line");
 
 function serviceCardHTML(service) {
@@ -13,12 +19,12 @@ function serviceCardHTML(service) {
     <article class="service-card" data-service-id="${service.id}">
       <div class="service-card-top">
         <h3>${escapeHTML(service.name)}</h3>
-        <span class="price-badge">${service.price} $</span>
+        <span class="price-badge">$${service.price}</span>
       </div>
       <p class="description">${escapeHTML(service.description)}</p>
       ${note}
       <button type="button" class="service-card-action" data-choose-service="${service.id}">
-        Choisir ce service
+        Choose this service
       </button>
     </article>`;
 }
@@ -26,7 +32,7 @@ function serviceCardHTML(service) {
 function categoryBlockHTML(category) {
   const services = activeServicesByCategory(category.id);
   return `
-    <div class="service-category" data-category="${category.id}">
+    <div class="service-category" id="cat-${category.id}" data-category="${category.id}">
       <div class="service-category-head">
         <div class="icon-badge">${iconMarkup(category.icon)}</div>
         <div>
@@ -44,6 +50,13 @@ function escapeHTML(value) {
   const div = document.createElement("div");
   div.textContent = value;
   return div.innerHTML;
+}
+
+if (heroCtaPrice) {
+  const minPrice = lowestActivePrice();
+  if (minPrice > 0) {
+    heroCtaPrice.textContent = ` — from $${minPrice}`;
+  }
 }
 
 if (servicesList) {
@@ -65,6 +78,20 @@ if (footerYearLine) {
   footerYearLine.textContent = `© ${year} Un Petit Coup de Main`;
 }
 
-// Expose the catalog lookup other modules (form.js) need, without a second
-// source of truth: they import directly from catalog.js instead.
+// Photo-ready season tiles: if a real photo is dropped into assets/seasons/,
+// reveal it and hide the fallback line illustration without code changes.
+document.querySelectorAll(".season-visual[data-photo]").forEach((tile) => {
+  const src = tile.getAttribute("data-photo");
+  if (!src) return;
+  const img = new Image();
+  img.className = "season-photo";
+  img.alt = "";
+  img.loading = "lazy";
+  img.addEventListener("load", () => {
+    tile.classList.add("has-photo");
+    tile.prepend(img);
+  });
+  img.src = src;
+});
+
 export { SERVICES };

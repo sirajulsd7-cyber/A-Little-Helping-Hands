@@ -1,4 +1,4 @@
-// "Choisir ce service" wiring + anchor-aware focus (Tech Spec §3).
+// "Choose this service" wiring + anchor-aware focus (Tech Spec §3).
 // Plain anchor links already get smooth scrolling from CSS
 // (html { scroll-behavior: smooth }, disabled under prefers-reduced-motion).
 
@@ -7,7 +7,7 @@ function prefersReducedMotion() {
 }
 
 function scrollToForm() {
-  const target = document.getElementById("reserver");
+  const target = document.getElementById("book");
   if (!target) return;
   target.scrollIntoView({
     behavior: prefersReducedMotion() ? "auto" : "smooth",

@@ -2,10 +2,10 @@ import { findService } from "./catalog.js";
 import { iconMarkup } from "./icons.js";
 
 const MESSAGES = {
-  required: "Ce champ est obligatoire.",
-  phone: "Veuillez entrer un numéro de téléphone valide.",
-  pastDate: "Veuillez choisir une date à partir d'aujourd'hui.",
-  consent: "Veuillez accepter pour envoyer votre demande.",
+  required: "This field is required.",
+  phone: "Please enter a valid phone number.",
+  pastDate: "Please choose a date from today onward.",
+  consent: "Please agree to send your request.",
 };
 
 const form = document.getElementById("booking-form");
@@ -58,7 +58,7 @@ function updateLivePrice() {
   }
   serviceNameField.value = service.name;
   servicePriceField.value = String(service.price);
-  livePriceValue.textContent = `${service.price} $`;
+  livePriceValue.textContent = `$${service.price}`;
   livePrice.hidden = false;
 }
 
@@ -126,12 +126,12 @@ function renderResultPanel(kind) {
   const role = isSuccess ? "status" : "alert";
   const icon = iconMarkup(isSuccess ? "check" : "alert");
   const title = isSuccess
-    ? "Merci, votre demande est envoyée !"
-    : "Oups, la demande n'a pas pu être envoyée.";
+    ? "Thanks, your request has been sent!"
+    : "Oops, your request couldn't be sent.";
   const text = isSuccess
-    ? "Un adulte responsable vous recontactera bientôt pour confirmer le service, la date et l'heure."
-    : "Vérifiez votre connexion et réessayez. Si le problème continue, réessayez un peu plus tard.";
-  const buttonLabel = isSuccess ? "Faire une autre demande" : "Réessayer";
+    ? "A responsible adult will get back to you soon to confirm the service, date and time."
+    : "Check your connection and try again. If the problem continues, try again a little later.";
+  const buttonLabel = isSuccess ? "Send another request" : "Try again";
   const buttonId = isSuccess ? "result-reset" : "result-retry";
 
   const panel = document.createElement("div");
@@ -178,7 +178,7 @@ function showPanel(kind) {
 async function submitForm() {
   submitButton.disabled = true;
   const originalLabel = submitButton.textContent;
-  submitButton.textContent = "Envoi en cours…";
+  submitButton.textContent = "Sending…";
 
   try {
     const body = new URLSearchParams(new FormData(form)).toString();
@@ -197,21 +197,23 @@ async function submitForm() {
   }
 }
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  clearAllErrors();
-  const errors = validate();
-  const fieldOrder = ["name", "phone", "address", "service", "date", "consent"];
-  const firstInvalid = fieldOrder.find((name) => errors[name]);
+if (form) {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    clearAllErrors();
+    const errors = validate();
+    const fieldOrder = ["name", "phone", "address", "service", "date", "consent"];
+    const firstInvalid = fieldOrder.find((name) => errors[name]);
 
-  if (firstInvalid) {
-    fieldOrder.forEach((name) => {
-      if (errors[name]) showError(name, errors[name]);
-    });
-    const el = form.elements.namedItem(firstInvalid);
-    if (el) el.focus();
-    return;
-  }
+    if (firstInvalid) {
+      fieldOrder.forEach((name) => {
+        if (errors[name]) showError(name, errors[name]);
+      });
+      const el = form.elements.namedItem(firstInvalid);
+      if (el) el.focus();
+      return;
+    }
 
-  submitForm();
-});
+    submitForm();
+  });
+}
