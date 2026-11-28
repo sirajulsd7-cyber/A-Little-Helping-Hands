@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Un Petit Coup de Main — Petits services de quartier</title>
+    <meta
+      name="description"
+      content="Petits travaux de jardin, d'hiver et de maison près de chez vous. Prix simples, demande en ligne, confirmation par un adulte responsable."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,800;0,900;1,900&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header class="site-header">
+      <div class="content-max">
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" />
+          <span class="brand-word">Un Petit Coup de Main</span>
+        </a>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#services">Services</a>
+          <a href="#comment-ca-marche">Comment ça marche</a>
+          <a href="#reserver">Réserver</a>
+        </nav>
+        <a class="btn btn-primary btn-small" href="#reserver">Réserver</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ===== Hero ===== -->
+      <section class="hero navy-panel on-navy">
+        <div class="content-max hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Petits services de quartier</span>
+            <h1>
+              Un petit coup de main
+              <span class="accent-yellow swoosh-under">près de chez vous&nbsp;!</span>
+            </h1>
+            <p class="subhead">
+              J'aide pour les petites tâches du jardin, de l'hiver et de la
+              maison. Choisissez un service, envoyez votre demande, et un
+              adulte responsable vous recontacte pour tout confirmer.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#services">Voir les services</a>
+              <a class="btn btn-secondary" href="#reserver">Faire une demande</a>
+            </div>
+            <p class="hero-tagline">
+              Petits services, petits prix, grandes ambitions.
+            </p>
+          </div>
+          <div class="hero-logo">
+            <img
+              src="assets/logo-placeholder.svg"
+              alt="Un Petit Coup de Main"
+              width="320"
+              height="320"
+            />
+          </div>
+        </div>
+        <div class="content-max">
+          <div class="icon-row" id="hero-icon-row"></div>
+        </div>
+      </section>
+
+      <!-- ===== Services ===== -->
+      <section id="services" class="section section-light">
+        <div class="content-max">
+          <div class="section-head">
+            <h2 class="swoosh-under">Ce que je peux faire</h2>
+            <p>
+              Des prix simples, fixés à l'avance. Le détail de chaque tâche
+              est confirmé avec vous avant le jour J.
+            </p>
+          </div>
+          <div id="services-list"></div>
+          <p class="services-note">
+            Les prix sont indiqués par tâche, pour une petite surface. Pour un
+            travail plus grand, le prix est discuté avant de commencer.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Comment ça marche ===== -->
+      <section id="comment-ca-marche" class="section navy-panel on-navy how-it-works">
+        <div class="content-max">
+          <div class="section-head">
+            <h2 class="swoosh-under" style="color: var(--color-white)">
+              Comment ça marche&nbsp;?
+            </h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">1</div>
+              <h3>Choisissez un service</h3>
+              <p>Parcourez la liste et sélectionnez ce dont vous avez besoin.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <h3>Envoyez votre demande</h3>
+              <p>Remplissez le petit formulaire, en moins d'une minute.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <h3>Un adulte vous recontacte</h3>
+              <p>
+                Un parent responsable vous appelle pour confirmer la tâche, le
+                jour et l'heure.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-number">4</div>
+              <h3>C'est fait&nbsp;!</h3>
+              <p>
+                Le travail est réalisé avec supervision, et vous payez une
+                fois le service terminé.
+              </p>
+            </div>
+          </div>
+          <div class="safety-note" id="safety-note-icon">
+            <div>
+              <h3>La sécurité d'abord</h3>
+              <p>
+                Chaque demande est vérifiée et acceptée par un adulte. Les
+                tâches restent simples et adaptées&nbsp;: pas de machines
+                dangereuses, pas d'objets lourds, pas de travail en hauteur.
+                La tonte se fait avec la tondeuse du client et sous la
+                supervision d'un adulte.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Booking form ===== -->
+      <section id="reserver" class="section section-ice">
+        <div class="content-max">
+          <div class="section-head">
+            <h2 class="swoosh-under">Faire une demande</h2>
+            <p>
+              Remplissez ce formulaire. Un adulte responsable vous
+              recontactera pour confirmer.
+            </p>
+          </div>
+
+          <div class="form-card" id="form-card">
+            <form
+              name="booking"
+              method="POST"
+              action="/gracias.html"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              id="booking-form"
+              novalidate
+            >
+              <input type="hidden" name="form-name" value="booking" />
+
+              <p class="honeypot-field">
+                <label>
+                  Ne pas remplir si vous êtes humain :
+                  <input name="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                </label>
+              </p>
+
+              <div class="field">
+                <label for="field-name">Votre nom</label>
+                <input
+                  type="text"
+                  id="field-name"
+                  name="name"
+                  placeholder="Prénom et nom"
+                  minlength="2"
+                  maxlength="80"
+                  required
+                  aria-describedby="error-name"
+                />
+                <p class="field-error" id="error-name" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="field-phone">Numéro de téléphone</label>
+                <input
+                  type="tel"
+                  id="field-phone"
+                  name="phone"
+                  placeholder="Pour vous rappeler"
+                  required
+                  aria-describedby="error-phone"
+                />
+                <p class="field-error" id="error-phone" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="field-address">Adresse du service</label>
+                <input
+                  type="text"
+                  id="field-address"
+                  name="address"
+                  placeholder="Rue, ville"
+                  minlength="5"
+                  maxlength="160"
+                  required
+                  aria-describedby="error-address"
+                />
+                <p class="field-error" id="error-address" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="field-service">Service souhaité</label>
+                <select id="field-service" name="service" required aria-describedby="error-service">
+                  <option value="">Choisir un service</option>
+                  <!-- OPTIONS:START — generated by scripts/build-options.js from js/catalog.js. Do not edit by hand. -->
+                  <option value="tondre-pelouse">Tondre la pelouse — 3 $</option>
+                  <option value="ramasser-feuilles">Ramasser les feuilles — 4 $</option>
+                  <option value="arroser-plantes">Arroser les plantes — 2 $</option>
+                  <option value="desherber">Désherber une petite zone — 3 $</option>
+                  <option value="balayer-terrasse">Balayer une terrasse — 3 $</option>
+                  <option value="deneiger-entree">Déneiger une petite entrée — 5 $</option>
+                  <option value="deneiger-escaliers">Déneiger les escaliers extérieurs — 3 $</option>
+                  <option value="deblayer-chemin">Déblayer un petit chemin — 5 $</option>
+                  <option value="ranger-garage">Ranger de petits objets dans un garage — 10 $</option>
+                  <option value="balayer-entree">Balayer une entrée — 5 $</option>
+                  <option value="nettoyer-meubles">Nettoyer les meubles de jardin — 3 $</option>
+                  <option value="ramasser-branches">Aider à ramasser des branches — 2 $</option>
+                  <option value="meubles-legers">Aider à installer et placer des meubles légers — 4 $</option>
+                  <!-- OPTIONS:END -->
+                </select>
+                <p class="field-error" id="error-service" role="alert" hidden></p>
+                <p class="live-price" id="live-price" hidden>
+                  Prix du service :
+                  <span class="price-badge" id="live-price-value">0 $</span>
+                </p>
+                <input type="hidden" name="service_name" id="field-service-name" />
+                <input type="hidden" name="service_price" id="field-service-price" />
+              </div>
+
+              <div class="field">
+                <label for="field-date">Date souhaitée</label>
+                <input type="date" id="field-date" name="date" aria-describedby="error-date" />
+                <p class="field-error" id="error-date" role="alert" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="field-message">Précisions</label>
+                <textarea
+                  id="field-message"
+                  name="message"
+                  placeholder="Taille de la zone, accès, horaires…"
+                  maxlength="500"
+                ></textarea>
+              </div>
+
+              <div class="field consent-field">
+                <input type="checkbox" id="field-consent" name="consent" required aria-describedby="error-consent" />
+                <label for="field-consent">
+                  J'accepte que mes informations soient utilisées uniquement
+                  pour répondre à ma demande.
+                  (<a href="#confidentialite">Voir la confidentialité</a>)
+                </label>
+              </div>
+              <p class="field-error" id="error-consent" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary" id="submit-button" style="width: 100%">
+                Envoyer ma demande
+              </button>
+              <p class="form-note">
+                Aucun paiement en ligne. Vous payez seulement une fois le
+                service terminé.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Privacy ===== -->
+      <section id="confidentialite" class="section section-light privacy-block">
+        <div class="content-max">
+          <div class="section-head">
+            <h2>Confidentialité</h2>
+          </div>
+          <p>
+            Les informations envoyées par ce formulaire (nom, téléphone,
+            adresse, service, date, message) servent uniquement à répondre à
+            votre demande. Elles sont transmises à un adulte responsable, ne
+            sont jamais affichées sur ce site, ne sont ni vendues ni
+            partagées, et sont supprimées une fois la demande traitée. Pour
+            faire supprimer vos informations, mentionnez-le lors de l'appel
+            de confirmation.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+      <div class="footer-swoosh"></div>
+      <div class="content-max">
+        <div class="footer-brand">
+          <img class="brand-mark" src="assets/logo-placeholder.svg" alt="" />
+        </div>
+        <div class="footer-lines">
+          <p class="line-1">Un Petit Coup de Main — by César</p>
+          <p>Petits services, petits prix, grandes ambitions.</p>
+          <p>
+            Les demandes, rendez-vous et paiements sont gérés par un adulte
+            responsable.
+          </p>
+        </div>
+        <p class="footer-meta">
+          <a href="#confidentialite">Confidentialité</a> ·
+          <span id="footer-year-line">© Un Petit Coup de Main</span>
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="js/nav.js"></script>
+    <script type="module" src="js/render.js"></script>
+    <script type="module" src="js/form.js"></script>
+  </body>
+</html>
