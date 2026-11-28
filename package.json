@@ -1,0 +1,9 @@
+{
+  "name": "un-petit-coup-de-main",
+  "private": true,
+  "type": "module",
+  "description": "Static single-page site. No build step: this file only lets scripts/build-options.js import js/catalog.js as an ES module.",
+  "scripts": {
+    "build-options": "node scripts/build-options.js"
+  }
+}
