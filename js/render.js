@@ -7,7 +7,7 @@ const footerYearLine = document.getElementById("footer-year-line");
 
 function serviceCardHTML(service) {
   const note = service.note
-    ? `<p class="note">${iconMarkup("alert")}${escapeHTML(service.note)}</p>`
+    ? `<p class="note">${iconMarkup("info")}${escapeHTML(service.note)}</p>`
     : "";
   return `
     <article class="service-card" data-service-id="${service.id}">
