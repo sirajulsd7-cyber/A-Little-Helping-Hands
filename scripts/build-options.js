@@ -26,7 +26,7 @@ function buildOptionsMarkup() {
       lines.push(
         `                  <option value="${service.id}">${escapeHTML(
           service.name
-        )} — ${service.price} $</option>`
+        )} — $${service.price}</option>`
       );
     }
   }
