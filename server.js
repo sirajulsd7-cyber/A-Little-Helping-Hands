@@ -232,7 +232,7 @@ function buildEmailText(fields) {
   const details = (fields.get("details") || "").trim() || "None";
 
   const lines = [
-    "New booking request — Un Petit Coup de Main",
+    "New booking request — HandyHand",
     "",
     `Name: ${sanitizeLine(fields.get("name"))}`,
     `Phone: ${sanitizeLine(fields.get("phone"))}`,
@@ -268,7 +268,7 @@ async function sendBookingEmail(fields) {
     body: JSON.stringify({
       from,
       to: [to],
-      subject: "New booking request — Un Petit Coup de Main",
+      subject: "New booking request — HandyHand",
       text: buildEmailText(fields),
     }),
     signal: AbortSignal.timeout(EMAIL_TIMEOUT_MS),
@@ -300,7 +300,7 @@ function sendNoJsErrorPage(res, statusCode, title, message) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${escapeHtmlText(title)} — Un Petit Coup de Main</title>
+    <title>${escapeHtmlText(title)} — HandyHand</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/styles.css" />

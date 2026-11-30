@@ -1,10 +1,10 @@
-# Un Petit Coup de Main
+# HandyHand
 
-Single-page static website for César's neighbourhood services, supervised by his father and hosted on Netlify.
+Single-page static website for César's neighbourhood services, supervised by a responsible adult and hosted on Netlify or custom VPS with Node.js.
 
 ## How César updates the site
 
-Everything César and his dad can change lives in one file: **`js/site-config.js`**.
+Everything César and a responsible adult can change lives in one file: **`js/site-config.js`**.
 
 1. **Change a price or hide a service:** Open `js/site-config.js`, find the service in `SERVICES`, and update its `price` (whole dollars) or set `active: false` to hide it.
 2. **Add days off or set hours:** In `AVAILABILITY`, add dates like `"2026-12-25"` to `busyDates`, or set `weekdayWindows` to pick which days and times are open.

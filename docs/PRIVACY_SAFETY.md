@@ -1,4 +1,4 @@
-# Privacy & Safety Rules: Un Petit Coup de Main
+# Privacy & Safety Rules: HandyHand
 
 > Document 6 of 8. These rules are non-negotiable. If a feature conflicts
 > with them, the feature changes. This document is a practical guide, not

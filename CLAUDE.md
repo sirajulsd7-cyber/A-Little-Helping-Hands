@@ -1,4 +1,4 @@
-# Agent Instructions: Un Petit Coup de Main
+# Agent Instructions: HandyHand
 
 > Document 7 of 8. These instructions are kept identical in `CLAUDE.md`
 > (Claude Code) and `AGENTS.md` (Codex). If you change one, change the other
@@ -6,10 +6,10 @@
 
 ## Project
 
-This is a single-page French website for a 12-year-old's neighbourhood
-services business, run with his father. The site shows 13 services with
-prices and sends booking requests to the father: by email first, by SMS
-later. It is a static site on Netlify.
+This is a single-page website for a 12-year-old's neighbourhood
+services business, run with a responsible adult. The site shows 13 services with
+prices and sends booking requests to a responsible adult: by email first, by SMS
+later. It is a static site on Netlify or custom server.
 
 ## Read before any work
 

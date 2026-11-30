@@ -1,4 +1,4 @@
-# Service Catalog: Un Petit Coup de Main
+# Service Catalog: HandyHand
 
 > Document 3 of 8. This is the single source of truth for services. The
 > service cards, the form dropdown and the live price line all read from this

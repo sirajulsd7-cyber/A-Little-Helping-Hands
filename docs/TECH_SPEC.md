@@ -1,4 +1,4 @@
-# Technical Spec: Un Petit Coup de Main
+# Technical Spec: HandyHand
 
 > Document 5 of 8. This spec describes what to build and how it must behave.
 > Before writing any code, the implementer reads all the documents in `docs/`.

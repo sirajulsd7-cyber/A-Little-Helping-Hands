@@ -1,5 +1,5 @@
 // ============================================================================
-// César's Control File — Un Petit Coup de Main
+// César's Control File — HandyHand
 // Edit this file with your dad to update services, prices, days off, or goals.
 // Keep the quotes ("") and commas (,) where they are, and never put private
 // info (last name, age, school, or home address) in this file.

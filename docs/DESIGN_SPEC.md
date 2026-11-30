@@ -1,11 +1,11 @@
-# Design Spec: Un Petit Coup de Main (v2: Foam-Finger brand)
+# Design Spec: HandyHand (v2: Foam-Finger brand)
 
 > Document 4 of 8. **v2 replaces the v1 blue–purple gradient.** The brand now comes from the official logo: a navy foam finger with yellow and white details and the line "Little hand, big help".
 > Feel: bold, sporty, friendly and local. It should read like a team cheering for the neighbourhood, while staying clean enough for an adult to trust.
 
 ## 1. Brand core
 - **Mark:** a foam finger ("#1" hand). Navy body, thick white outline, white line details, and Canadian / local skyline icons on the finger.
-- **Brand line:** "Little hand, big help" (in the logo). The French version, "Un petit coup de main", is the business name. See the open decision in §11.
+- **Brand line:** "Little hand, big help" (in the logo). The business name is "HandyHand".
 - **Personality:** energetic, helpful, proud and honest. Not childish, and not corporate.
 - **Brand devices**, taken from the logo and reused on the site:
   1. **Thick white outline** around navy shapes, like a sticker or badge.
@@ -77,7 +77,7 @@ Use uppercase only for H1 accent words and eyebrows, never for body text.
 - **Shadow:** `0 8px 24px rgba(2, 27, 81, 0.10)`. Hover: `0 12px 32px rgba(2, 27, 81, 0.16)` with a 2px lift.
 
 ## 5. Layout (single page)
-1. **Header:** white with a bottom border. The logo mark (small foam finger) and the "Un Petit Coup de Main" wordmark sit on the left, in navy Montserrat 800. Nav links are navy, and the "Réserver" button is yellow with navy text. On mobile, show only the mark, the wordmark and the button.
+1. **Header:** white with a bottom border. The logo mark (small foam finger) and the "HandyHand" wordmark sit on the left, in navy Montserrat 800. Nav links are navy, and the "Book now" button is yellow with navy text. On mobile, show only the mark, the wordmark and the button.
 2. **Hero:** a full-width **navy** panel with the white inner outline.
    - Left: eyebrow (yellow), then the H1 in white with the key words in yellow ("près de chez vous !") and the swoosh underneath. Then the subheadline (white), the yellow primary button, the white-outline secondary button, and the brand line.
    - Right: the logo, large, sitting on the navy (on mobile it goes above the text). Use the logo **as provided**, without recolouring or cropping it.
@@ -108,7 +108,7 @@ Use uppercase only for H1 accent words and eyebrows, never for body text.
 ## 8. Logo usage
 - **Primary logo:** the full foam-finger artwork, on white or on navy.
 - **Clear space:** at least the width of the finger's tip on every side.
-- **Minimum size:** 120px tall for the full logo. Below that, use the **wordmark only** ("Un Petit Coup de Main" in navy Montserrat 800). Do not shrink the finger until the text is unreadable.
+- **Minimum size:** 120px tall for the full logo. Below that, use the **wordmark only** ("HandyHand" in navy Montserrat 800). Do not shrink the finger until the text is unreadable.
 - **Favicon / small mark:** a simplified finger silhouette in navy with a white outline, with no text and no skyline. It needs a vector version (see §11).
 - **Don't:** recolour it, stretch it, rotate it, add effects or drop shadows, place it on yellow or busy backgrounds, or retype its text in another font.
 - **File needs:** the current file is a JPEG on white. The site needs an **SVG or transparent PNG** version, and the build must not ship the JPEG with a white box around it.
@@ -127,6 +127,6 @@ Keep it minimal: card lift and button transitions at 150–200ms ease-out, and s
 - [ ] **Language:** the logo line is English ("Little hand, big help") while the site copy is French. Options: keep the English line as a brand slogan on a French site, add a French logo version, or make the site bilingual.
 - [ ] **Location:** the logo shows a maple leaf, a tower and mountains, which suggests a western Canadian city rather than Quebec. Confirm the city and province. It changes the privacy notes and the language choice.
 - [ ] **Services in the logo icons:** the icon row shows **car washing** and **trash / recycling bins**, and neither is among the 13 catalogue services. Either add them to the catalogue (with César's prices) or use a logo version with leaf / snow / home icons only.
-- [ ] **Business name:** the logo does not contain "Un Petit Coup de Main". Confirm that the name stays, and that the wordmark next to the logo is correct.
+- [x] **Business name:** The business name is confirmed as "HandyHand", written with capital H twice.
 - [ ] **Vector files:** get an SVG or transparent PNG of the logo, plus a simple icon-only version for the favicon.
 - [ ] **César's approval:** v1 used the blue–purple colours he chose. Confirm he is happy with navy and yellow.

@@ -1,10 +1,10 @@
-# Project Brief: Un Petit Coup de Main
+# Project Brief: HandyHand
 
 > Document 1 of 8. The other documents follow from this one. If any document contradicts this brief, this brief wins until it is updated.
 
 ## 1. Summary
 
-**Un Petit Coup de Main**, "by César", is a single-page website for a small neighbourhood services business run by César (age 12), with his father supervising.
+**HandyHand**, "by César", is a single-page website for a small neighbourhood services business run by César (age 12), with a responsible adult supervising.
 
 The site shows the services César offers and their prices, and it lets a neighbour send a booking request. Each request goes to César's father. He contacts the customer, confirms the job, oversees the work and handles payment.
 

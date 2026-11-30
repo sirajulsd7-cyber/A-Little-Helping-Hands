@@ -1,5 +1,5 @@
 /*
-  Design tokens: Un Petit Coup de Main (Design Spec v2, foam-finger brand).
+  Design tokens: HandyHand (Design Spec v2, foam-finger brand).
   Every colour, spacing, radius and shadow value used anywhere else in the
   CSS must be one of these custom properties. No raw hex or px values
   outside this file (Acceptance checklist tests for this with a grep).

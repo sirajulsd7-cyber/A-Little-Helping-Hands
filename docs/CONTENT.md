@@ -1,4 +1,4 @@
-# Content Document: Un Petit Coup de Main
+# Content Document: HandyHand
 
 > Document 2 of 8. This file holds all the user-facing copy, in English. Use
 > it word for word, and do not invent or rephrase copy in code. Service
@@ -6,9 +6,8 @@
 > `SERVICE_CATALOG.md`.
 >
 > **v2 (English):** the site switched from French to English. The logo line
-> "Little hand, big help" is now the site's tagline, replacing the old French
-> tagline everywhere it appeared (hero and footer). The business name stays
-> "Un Petit Coup de Main." Prices display as `$3`, not `3 $`. Section order
+> "Little hand, big help" is now the site's tagline. The business name is
+> "HandyHand." Prices display as `$3`, not `3 $`. Section order
 > below follows the current build order, not the original numbering.
 
 ## Tone
@@ -18,14 +17,14 @@ sentences short and avoid technical words.
 
 ## 1. Page metadata
 
-- **Title (browser tab):** Un Petit Coup de Main — Small neighbourhood services
+- **Title (browser tab):** HandyHand — Small neighbourhood services
 - **Meta description:** Small garden, winter and home jobs near you. Simple
   prices, an online request, confirmed by a responsible adult.
 - **Language attribute:** en
 
 ## 2. Header
 
-- **Logo text:** Un Petit Coup de Main
+- **Logo text:** HandyHand
 - **Navigation links:** Services · How it works · FAQ
 - **Header button:** Book now
 
@@ -234,12 +233,12 @@ sentences short and avoid technical words.
 
 ## 13. Footer
 
-- **Line 1:** Un Petit Coup de Main — by César
+- **Line 1:** HandyHand — by César
 - **Line 2:** Little hand, big help.
 - **Line 3:** Requests, appointments and payments are handled by a
   responsible adult.
 - **Link:** Privacy
-- **Copyright:** © {current year} Un Petit Coup de Main
+- **Copyright:** © {current year} HandyHand
 
 ## 14. Copy that must never appear
 

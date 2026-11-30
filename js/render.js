@@ -616,7 +616,7 @@ if (heroIconRow) {
 
 if (footerYearLine) {
   const year = new Date().getFullYear();
-  footerYearLine.textContent = `© ${year} Un Petit Coup de Main`;
+  footerYearLine.textContent = `© ${year} HandyHand`;
 }
 
 renderAll();

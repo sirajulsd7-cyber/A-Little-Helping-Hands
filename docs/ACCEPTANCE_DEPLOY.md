@@ -1,4 +1,4 @@
-# Acceptance Checklist + Deploy Plan: Un Petit Coup de Main
+# Acceptance Checklist + Deploy Plan: HandyHand
 
 > Document 8 of 8. v1 is done only when every box in Part A is checked in a
 > real browser, on the deployed preview URL.
