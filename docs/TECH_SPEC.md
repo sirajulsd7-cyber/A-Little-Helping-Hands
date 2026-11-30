@@ -48,43 +48,38 @@
 
 ## 4. Booking form: Phase A (launch)
 
-### 4.1 Form setup
+### 4.1 Multi-step booking flow and form setup
 
-- The form has `name="booking"`, the Netlify form attribute and a honeypot
-  field (hidden from humans, and with `aria-hidden` set).
-- It includes the hidden `form-name` input that Netlify Forms requires.
-- Fields: `name, phone, address, service, service_name, service_price, date,
-  message, consent`.
-- `service_name` and `service_price` are hidden fields filled in from the
-  catalog when a service is chosen, so the father's email is readable on its
-  own.
+- Customers select one or more services as cards in `#services`, see a running total in the sticky/floating basket bar, and open the `"Your request"` booking panel (`Services → When → You → Review`).
+- The static HTML includes `<form name="booking">` with `data-netlify="true"`, `netlify-honeypot="bot-field"`, and the hidden `form-name` input so Netlify Forms detects every field at deploy.
+- Hidden fields populated before submission:
+  - `services`: comma-separated service ids (e.g. `"ramasser-feuilles,ramasser-branches"`)
+  - `services_readable`: readable summary (e.g. `"Rake the leaves $4, Help pick up branches $2"`)
+  - `estimated_total`: numeric total in dollars (e.g. `"6"`)
+  - `preferred_day`: ISO date (`YYYY-MM-DD`), `"snowfall"`, or `"flexible"`
+  - `time_window`: chosen window label (e.g. `"After school"`, `"Weekend morning"`, `"Weekend afternoon"`, `"I'm flexible"`), or empty if `"snowfall"`
+  - `snowfall_request`: `"yes"` or `"no"`
+- Visible fields: `name`, `phone`, `address`, `details` (optional), `consent`.
+- No-JS fallback: the static form in `#book` keeps a `<select name="service">` with generated `<option>`s plus visible `name`, `phone`, `address`, `date`, `details`, and `consent` fields posting to `/gracias.html`.
 
 ### 4.2 Validation
 
-Run validation on the client before submitting, and show the messages from
-`CONTENT.md` inline under each field.
+Validate each field when it loses focus (`blur`), and again before advancing steps or submitting. Show errors with an icon and text linked via `aria-describedby`.
 
 - `name`: required, 2 to 80 characters.
-- `phone`: required. Allow digits, spaces, `+`, `-`, `(` and `)`, with at
-  least 10 digits once cleaned.
-- `address`: required, 5 to 160 characters.
-- `service`: required, and it must be an id that exists in the catalog.
-- `date`: optional. If filled in, it must be today or later; set the input's
-  `min` to today.
-- `message`: optional, 500 characters maximum.
+- `phone`: required. Allow digits, spaces, `+`, `-`, `(` and `)`, with at least 10 digits once cleaned.
+- `address`: required, 5 to 160 characters. If `serviceArea` is set in `js/site-config.js`, check for a postal code matching a listed prefix; if missing or non-matching, show the out-of-area message and disable Continue.
+- `details`: optional, 500 characters maximum.
 - `consent`: required.
 
 ### 4.3 Submission
 
-- Submit with `fetch` as a URL-encoded POST to the page's own path, using the
-  format Netlify Forms accepts. Do not navigate away from the page.
-- While sending: disable the button and show the "Envoi en cours…" label.
-- Success (2xx response): replace the form with the success panel. "Faire
-  une autre demande" resets the form and shows it again.
-- Failure (network error or non-2xx response): show the error panel and keep
-  everything the user typed. "Réessayer" submits again.
+- Submit with `fetch` as a URL-encoded POST to the page's own path, using the format Netlify Forms accepts. Do not navigate away from the page.
+- While sending: disable the `"Send request"` button, show a spinner, and read `"Sending…"`.
+- Success (2xx response): show the success panel (`Request sent!`) with either the `callbackHours` copy or the `"soon"` copy. `"Book another service"` clears the basket and all fields and returns to `#services`. `"Back to the page"` closes the panel.
+- Failure (network error or non-2xx response): show the error panel (`Your request didn't go through.`) and keep all entered data. `"Try again"` resubmits.
 - Never fail silently. Every path ends in a visible success or error state.
-- No-JS fallback: a normal POST to a simple thank-you page.
+- State lives in memory only — never in `localStorage`, `sessionStorage`, or cookies, and never logged to the console.
 
 ### 4.4 Delivery
 

@@ -246,3 +246,57 @@ sentences short and avoid technical words.
 - César's last name, age, school, photo or home address
 - Reviews, star ratings, "X happy customers" or any other invented number
 - Promises of guaranteed time slots or availability
+
+## 15. Booking flow copy (v2.1)
+
+Use this copy word for word in the multi-service selection and booking panel:
+
+- **Filter chips:** `In season now` · `Yard` · `Winter` · `Home` · `All`
+- **Status badges:** `In season now` · `Your mower` · `Light snow only`
+- **Out-of-season note:** `Back in {season}`
+- **Card button:** `Add` · `Added ✓`
+- **Details link:** `Details`
+- **Details headings:** `What's included` · `Not included` · `Price is for` · `What I need from you`
+- **Details buttons:** `Add to my request` · `Remove`
+- **Basket bar:** `{n} service · ${total} · Continue` / `{n} services · ${total} · Continue`
+- **Suggestion:** `Often added: {name} · ${price}`   **Button:** `+ Add`
+- **Combo price label:** `Total ${sum}` (only if `discount > 0`: `Save ${discount}`)
+
+- **Panel title:** `Your request`
+- **Stepper:** `Services` · `When` · `You` · `Review`
+- **Leave confirmation:** `Leave your request? Your details will be cleared.`   **Buttons:** `Leave` · `Stay`
+
+### When
+- **Heading:** `When works for you?`
+- **Helper:** `This is your preferred time. A responsible adult will call to confirm.`
+- **Windows:** `After school` · `Weekend morning` · `Weekend afternoon` · `I'm flexible`
+- **Snow option:** `After the next light snowfall`
+- **Fully booked:** `I'm fully booked for the next two weeks. Choose "I'm flexible" and send your request anyway.`
+
+### You
+- **Heading:** `Where can I help?`
+- **Area OK:** `Great, you're in my area!`
+- **Out of area:** `Sorry, I only help close to home for now.`
+
+### Review
+- **Heading:** `Check your request`
+- **Total label:** `Estimated total`
+- **Edit link:** `Edit`
+- **Trust line:** `No online payment · Pay after the job · Free to cancel`
+- **Button:** `Send request`   **While sending:** `Sending…`
+
+### Success
+- **Title:** `Request sent!`
+- **What happens next:**
+  1. `A responsible adult will call you within {callbackHours} hours.` (if `null`: `A responsible adult will call you soon.`)
+  2. `You agree on the time together.`
+  3. `The job gets done, and you pay after.`
+- **Buttons:** `Book another service` · `Back to the page`
+
+### Error
+- **Title:** `Your request didn't go through.`
+- **Text:** `Check your connection and try again. Your details are still here.`
+- **Button:** `Try again`
+
+### Savings goal (only if set)
+- `I'm saving for {label}`   `${current} of ${target}`

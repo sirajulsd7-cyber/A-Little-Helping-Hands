@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Un Petit Coup de Main">
-  <rect width="64" height="64" rx="14" fill="#021b51" />
+  <rect width="64" height="64" rx="16" fill="#021b51" />
   <path
-    d="M22 40 V28 a4 4 0 0 1 8 0 V24 a4 4 0 0 1 8 0 V24 a4 4 0 0 1 8 0 V34 a8 8 0 0 1 -8 8 H30 a8 8 0 0 1 -8 -8 Z"
-    fill="none"
+    d="M22 46 L17 30 C16 25 20 23 23 26 L25 28 L25 14 C25 9 33 9 33 14 L33 26 L34 26 C38 26 41 29 41 33 L41 34 C44 34 47 37 47 41 L47 48 C47 52 43 55 38 55 L28 55 C24 55 23 52 22 46 Z"
+    fill="#0b2c78"
     stroke="#ffffff"
-    stroke-width="3.5"
-    stroke-linecap="round"
+    stroke-width="2.5"
     stroke-linejoin="round"
   />
+  <rect x="26" y="47" width="17" height="5" rx="2.5" fill="#facf08" />
+  <circle cx="50" cy="14" r="4" fill="#facf08" />
 </svg>

@@ -26,8 +26,15 @@ const PATHS = {
     '<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>',
   plus:
     '<line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>',
+  x: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
+  clock:
+    '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+  chevronUp: '<polyline points="18 15 12 9 6 15"/>',
+  chevronDown: '<polyline points="6 9 12 15 18 9"/>',
   arrowRight:
     '<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>',
+  trash:
+    '<polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
 };
 
 export function iconMarkup(name, extraClass) {
@@ -35,4 +42,40 @@ export function iconMarkup(name, extraClass) {
   if (!body) throw new Error(`Unknown icon: ${name}`);
   const cls = extraClass ? ` class="${extraClass}"` : "";
   return `<svg${cls} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${body}</svg>`;
+}
+
+// Token-styled line illustrations shown on cards and in the details sheet
+// when a service's `image` field is `null`.
+const ILLUSTRATIONS = {
+  jardin: `
+    <svg class="service-illus" viewBox="0 0 160 88" fill="none" aria-hidden="true" focusable="false">
+      <path d="M18 70 Q80 56 142 70" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M62 66 C62 46 74 30 96 24 C98 44 86 60 62 66 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M62 66 L86 38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="122" cy="26" r="10" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M36 48 C36 40 44 36 50 40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>`,
+  hiver: `
+    <svg class="service-illus" viewBox="0 0 160 88" fill="none" aria-hidden="true" focusable="false">
+      <path d="M16 68 Q56 58 92 68 T144 66" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+        <line x1="80" y1="20" x2="80" y2="56"/>
+        <line x1="62" y1="38" x2="98" y2="38"/>
+        <line x1="67" y1="25" x2="93" y2="51"/>
+        <line x1="93" y1="25" x2="67" y2="51"/>
+      </g>
+      <circle cx="42" cy="30" r="3" fill="currentColor"/>
+      <circle cx="118" cy="26" r="3" fill="currentColor"/>
+      <circle cx="126" cy="46" r="2.5" fill="currentColor"/>
+    </svg>`,
+  maison: `
+    <svg class="service-illus" viewBox="0 0 160 88" fill="none" aria-hidden="true" focusable="false">
+      <path d="M44 44 L80 18 L116 44 V70 H44 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="70" y="48" width="20" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M126 24 L128 29 L133 31 L128 33 L126 38 L124 33 L119 31 L124 29 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </svg>`,
+};
+
+export function categoryIllustration(categoryId) {
+  return ILLUSTRATIONS[categoryId] || ILLUSTRATIONS.maison;
 }

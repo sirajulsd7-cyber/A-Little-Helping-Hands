@@ -36,7 +36,10 @@
   --eyebrow-size: 13px;
   --body-size-mobile: 16px;
   --body-size-desktop: 17px;
+  --panel-body-size: 18px;
   --small-size: 14px;
+  --touch-target-min: 48px;
+  --backdrop: rgba(2, 27, 81, 0.52);
 
   /* Spacing scale (Design Spec v2 §4) */
   --space-1: 4px;

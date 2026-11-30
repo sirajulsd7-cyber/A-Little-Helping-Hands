@@ -51,6 +51,20 @@
 - [ ] The honeypot is in place and spam filtering is turned on in the
   dashboard.
 
+### Multi-step booking flow (v2.1)
+
+- [ ] Selecting and deselecting a card updates the basket bar and the total; removing an item from the bar works.
+- [ ] The details sheet/modal opens, adds or removes the service, and closes with focus returned.
+- [ ] The default season filter is correct for today's date, and the fallback to "All" works.
+- [ ] The snowfall option appears only when a winter service is in the basket.
+- [ ] The day and window chips follow the control file (`js/site-config.js`), and every TBD fallback behaves as specified.
+- [ ] The area check works when `serviceArea` is set and is skipped when it is `null`.
+- [ ] Edit links, the stepper, and the browser/phone Back button all return to the right step without losing data.
+- [ ] Escape asks for confirmation when data has been entered.
+- [ ] Success and error panels both appear (including offline failure simulation), and data survives an error.
+- [ ] A real test submission on the deploy preview arrives in the father's email with every hidden field filled (`services`, `services_readable`, `estimated_total`, `preferred_day`, `time_window`, `snowfall_request`).
+- [ ] `localStorage`, `sessionStorage`, cookies, and the browser console contain no customer data.
+
 ### Privacy and security
 
 - [ ] After a submission, `localStorage`, `sessionStorage` and cookies are
