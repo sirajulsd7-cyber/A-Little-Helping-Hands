@@ -30,7 +30,7 @@ export const SERVICES = [
     sizeNote: "a small lawn",
     customerProvides: "your lawn mower",
     seasons: ["spring", "summer"],
-    image: null,
+    image: "tondre-pelouse.jpg",
   },
   {
     id: "ramasser-feuilles",
@@ -45,7 +45,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["fall"],
-    image: null,
+    image: "ramasser-feuilles.jpg",
   },
   {
     id: "arroser-plantes",
@@ -60,7 +60,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["spring", "summer"],
-    image: null,
+    image: "arroser-plantes.jpg",
   },
   {
     id: "desherber",
@@ -75,7 +75,7 @@ export const SERVICES = [
     sizeNote: "a small area",
     customerProvides: null,
     seasons: ["spring", "summer"],
-    image: null,
+    image: "desherber.jpg",
   },
   {
     id: "balayer-terrasse",
@@ -106,7 +106,7 @@ export const SERVICES = [
     sizeNote: "a small driveway",
     customerProvides: null,
     seasons: ["winter"],
-    image: null,
+    image: "deneiger-entree.jpg",
   },
   {
     id: "deneiger-escaliers",
@@ -122,7 +122,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["winter"],
-    image: null,
+    image: "deneiger-escaliers.jpg",
   },
   {
     id: "deblayer-chemin",
@@ -138,7 +138,7 @@ export const SERVICES = [
     sizeNote: "a small path or walkway",
     customerProvides: null,
     seasons: ["winter"],
-    image: null,
+    image: "deblayer-chemin.jpg",
   },
   {
     id: "ranger-garage",
@@ -153,7 +153,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["all"],
-    image: null,
+    image: "ranger-garage.jpg",
   },
   {
     id: "balayer-entree",
@@ -168,7 +168,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["all"],
-    image: null,
+    image: "balayer-entree.jpg",
   },
   {
     id: "nettoyer-meubles",
@@ -183,7 +183,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["all"],
-    image: null,
+    image: "nettoyer-meubles.jpg",
   },
   {
     id: "ramasser-branches",
@@ -198,7 +198,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["all"],
-    image: null,
+    image: "ramasser-branches.jpg",
   },
   {
     id: "meubles-legers",
@@ -214,7 +214,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["all"],
-    image: null,
+    image: "meubles-legers.jpg",
   },
 ];
 
