@@ -746,6 +746,133 @@ h3 {
   color: var(--color-navy);
 }
 
+/* ---------- Meet César (About) ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1.25fr 0.9fr;
+    gap: var(--space-8);
+  }
+}
+
+.about-copy .eyebrow {
+  margin-bottom: var(--space-3);
+}
+
+.about-copy h2 {
+  margin-bottom: var(--space-4);
+}
+
+.about-lead {
+  font-size: var(--body-size-mobile);
+  font-weight: 500;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3);
+}
+
+@media (min-width: 1024px) {
+  .about-lead {
+    font-size: var(--panel-body-size);
+  }
+}
+
+.about-copy p {
+  margin: 0 0 var(--space-4);
+  color: var(--color-muted);
+}
+
+.about-promises {
+  margin: var(--space-5) 0 var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-5);
+}
+
+.about-promises h3 {
+  font-size: var(--h3-size-mobile);
+  margin: 0 0 var(--space-3);
+  color: var(--color-navy);
+}
+
+.about-promise-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.about-promise-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-weight: 600;
+  color: var(--color-navy);
+  font-size: var(--body-size-mobile);
+}
+
+.about-promise-list .trust-check {
+  background: var(--color-navy);
+  color: var(--color-yellow);
+}
+
+.about-copy .savings-goal {
+  margin: var(--space-4) 0;
+}
+
+.about-cta {
+  margin-top: var(--space-5);
+}
+
+.about-panel {
+  padding: var(--space-7) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 1024px) {
+  .about-panel {
+    padding: var(--space-8);
+  }
+}
+
+.about-logo-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-logo-stage img {
+  width: 180px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .about-logo-stage img {
+    width: 220px;
+  }
+}
+
+.about-panel-caption {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--body-size-mobile);
+  font-weight: 800;
+  color: var(--color-yellow);
+  text-align: center;
+}
+
 /* ---------- Seasons bento ---------- */
 .bento-rows {
   display: flex;

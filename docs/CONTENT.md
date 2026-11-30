@@ -25,7 +25,7 @@ sentences short and avoid technical words.
 ## 2. Header
 
 - **Logo text:** HandyHand
-- **Navigation links:** Services · How it works · FAQ
+- **Navigation links:** Services · How it works · About · FAQ
 - **Header button:** Book now
 
 ## 3. Hero
@@ -71,7 +71,25 @@ sentences short and avoid technical words.
   height. Mowing is done with the customer's mower and under adult
   supervision.
 
-## 5. Seasons bento
+## 5. Meet César (About HandyHand)
+
+- **Section anchor:** `#about`
+- **Eyebrow:** About HandyHand
+- **Headline (H2, italic + swoosh on "César"):** Meet César
+- **Story paragraph 1 (to be confirmed or rewritten by César in his own words):**
+  Hi, I'm César! HandyHand is my very first business. I help my neighbours with small jobs around the house and yard, and I earn my own money doing them well.
+- **Story paragraph 2 (to be confirmed or rewritten by César in his own words):**
+  A responsible adult from my family checks every request, talks with you on the phone, and supervises the work. That way you can book with peace of mind.
+- **Promise list title:** My promise to you
+- **Promises:**
+  1. I show up when we agreed.
+  2. I do every job carefully.
+  3. My prices are simple and fair.
+- **Button (secondary):** Send a request (scrolls to `#book`)
+- **Visual:** Logo artwork on a navy panel with white inner outline. No photo of César.
+- **Savings goal:** Displayed under promises only if `SAVINGS_GOAL` in `js/site-config.js` is set.
+
+## 6. Seasons bento
 
 - **Section title (H2, italic on "every season"):** A helping hand for every
   season

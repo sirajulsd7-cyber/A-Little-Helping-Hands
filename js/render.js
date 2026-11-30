@@ -28,6 +28,7 @@ const filtersEl = document.getElementById("services-filters");
 const suggestionEl = document.getElementById("service-suggestion");
 const combosEl = document.getElementById("combos-row");
 const savingsGoalEl = document.getElementById("savings-goal");
+const aboutSavingsGoalEl = document.getElementById("about-savings-goal");
 const basketBarEl = document.getElementById("basket-bar");
 const detailsDialogEl = document.getElementById("details-dialog");
 const srAnnouncer = document.getElementById("sr-announcer");
@@ -129,16 +130,19 @@ function serviceCardHTML(service) {
 }
 
 function renderSavingsGoal() {
-  if (!savingsGoalEl) return;
+  const goalEls = [savingsGoalEl, aboutSavingsGoalEl].filter(Boolean);
+  if (goalEls.length === 0) return;
+
   if (!SAVINGS_GOAL) {
-    savingsGoalEl.hidden = true;
-    savingsGoalEl.innerHTML = "";
+    goalEls.forEach((el) => {
+      el.hidden = true;
+      el.innerHTML = "";
+    });
     return;
   }
   const { label, current, target } = SAVINGS_GOAL;
   const pct = target > 0 ? Math.min(100, Math.round((current / target) * 100)) : 0;
-  savingsGoalEl.hidden = false;
-  savingsGoalEl.innerHTML = `
+  const markup = `
     <div class="savings-goal-head">
       <span class="savings-goal-label">I'm saving for ${escapeHTML(label)}</span>
       <span class="savings-goal-amount">$${current} of $${target}</span>
@@ -146,6 +150,11 @@ function renderSavingsGoal() {
     <div class="savings-goal-track" aria-hidden="true">
       <div class="savings-goal-fill" style="width: ${pct}%"></div>
     </div>`;
+
+  goalEls.forEach((el) => {
+    el.hidden = false;
+    el.innerHTML = markup;
+  });
 }
 
 function renderCombos() {
