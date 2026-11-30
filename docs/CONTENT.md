@@ -58,14 +58,14 @@ sentences short and avoid technical words.
 |---|---|---|
 | 1 | Choose a service | Browse the list and pick what you need. |
 | 2 | Send your request | Fill in the short form, in under a minute. |
-| 3 | A responsible adult calls you back | A responsible parent calls to confirm the task, the day and the time. |
+| 3 | A responsible adult calls you back | A responsible adult calls to confirm the task, the day and the time. |
 | 4 | All done! | The job is done under supervision, and you pay once the service is complete. |
 
 - **Button inside step 4's card:** Book now
 
 ### Safety note (block under "How it works", yellow-soft box)
 
-- **Title:** Safety first
+- **Title:** Our safety commitment
 - **Text:** Every request is checked and accepted by an adult. Tasks stay
   simple and suitable: no dangerous machines, no heavy objects, no work at
   height. Mowing is done with the customer's mower and under adult
