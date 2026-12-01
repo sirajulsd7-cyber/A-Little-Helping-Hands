@@ -90,7 +90,7 @@ export const SERVICES = [
     sizeNote: null,
     customerProvides: null,
     seasons: ["spring", "summer", "fall"],
-    image: null,
+    image: "balayer-terrasse.jpg",
   },
   {
     id: "deneiger-entree",
