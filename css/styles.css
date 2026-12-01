@@ -366,6 +366,7 @@ h3 {
 .brand-mark {
   width: 36px;
   height: 36px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
