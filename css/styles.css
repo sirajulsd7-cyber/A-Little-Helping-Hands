@@ -364,8 +364,8 @@ h3 {
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  width: 46px;
+  height: 46px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -383,8 +383,8 @@ h3 {
     gap: var(--space-2);
   }
   .brand-mark {
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
   }
   .brand-word {
     font-size: var(--eyebrow-size);
